@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>schrome_tab</name>
+        <page display_value="Safety WS">c153ecd0943232107f44324293865fe2</page>
+        <required_translations/>
+        <route/>
+        <suffix>chrome_tab</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-29 13:24:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>c523cfa8c8b632107f44af48ca551ddd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>schrome_tab</sys_name>
+        <sys_package display_value="Safety" source="x_snc_safety">ac7904dde42611107f448c3c6eac08ec</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety">ac7904dde42611107f448c3c6eac08ec</sys_scope>
+        <sys_update_name>sys_ux_page_property_c523cfa8c8b632107f44af48ca551ddd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-29 13:24:05</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_snc_safety.c153ecd0943232107f44324293865fe2.root.global.schrome_tab</unique_name>
+        <value>   {&#13;
+     "contextual": [&#13;
+        "record"&#13;
+     ],&#13;
+     "maxMainTabLimit": 10,&#13;
+     "maxTotalSubTabLimit": 30&#13;
+  }</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=c523cfa8c8b632107f44af48ca551ddd"/>
+</record_update>
